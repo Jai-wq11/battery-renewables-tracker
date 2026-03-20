@@ -1,0 +1,25 @@
+{
+  "name": "battery-renewables-tracker",
+  "version": "1.0.0",
+  "description": "Battery & Renewable Energy Investment Dashboard for APAC Markets",
+  "main": "index.html",
+  "scripts": {
+    "fetch": "node fetch-data.js",
+    "scan": "node ../scripts/battery-renewables-scan-enhanced.js",
+    "open": "open index.html",
+    "start": "python3 -m http.server 8080 || python -m SimpleHTTPServer 8080"
+  },
+  "keywords": [
+    "battery",
+    "renewable-energy",
+    "investment",
+    "apac",
+    "dashboard",
+    "openclaw"
+  ],
+  "author": "OpenClaw",
+  "license": "Private",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

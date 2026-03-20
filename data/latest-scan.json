@@ -1,0 +1,115 @@
+{
+  "scan_timestamp": "2026-03-20T09:00:00Z",
+  "scan_type": "battery-renewables",
+  "version": "1.0.0",
+  "markets": ["australia", "japan", "south-korea", "india", "china", "southeast-asia", "global"],
+  "news": [
+    {
+      "title": "CATL Unveils 500Wh/kg Solid-State Battery for Mass Production",
+      "source": "Bloomberg",
+      "date": "2026-03-20",
+      "market": "china",
+      "signal": "green",
+      "url": "https://example.com",
+      "summary": "Chinese battery giant CATL announces breakthrough solid-state battery technology with 500Wh/kg energy density, targeting 2027 mass production. This could revolutionize EV range and charging times."
+    },
+    {
+      "title": "Australia Commits $3.5B to Solar Manufacturing Hub",
+      "source": "Reuters",
+      "date": "2026-03-19",
+      "market": "australia",
+      "signal": "green",
+      "url": "https://example.com",
+      "summary": "Australian government announces major investment in domestic solar panel manufacturing, aiming to produce 10GW annually by 2028 and reduce dependence on imports."
+    },
+    {
+      "title": "India's Lithium Reserves Valued at $500B",
+      "source": "Financial Times",
+      "date": "2026-03-19",
+      "market": "india",
+      "signal": "green",
+      "url": "https://example.com",
+      "summary": "New geological surveys confirm India's Jammu & Kashmir lithium deposits are larger than initially estimated, potentially reshaping global battery supply chains."
+    },
+    {
+      "title": "Japan Approves 15GW Offshore Wind Projects",
+      "source": "Nikkei Asia",
+      "date": "2026-03-18",
+      "market": "japan",
+      "signal": "green",
+      "url": "https://example.com",
+      "summary": "Japanese government fast-tracks approval for 15GW of offshore wind projects as part of energy security strategy, representing $25B in investments."
+    },
+    {
+      "title": "Lithium Prices Drop 18% on Oversupply",
+      "source": "Mining.com",
+      "date": "2026-03-18",
+      "market": "global",
+      "signal": "yellow",
+      "url": "https://example.com",
+      "summary": "Lithium carbonate prices fall to 12-month low as new Australian and Chilean mines ramp up production faster than EV demand growth."
+    },
+    {
+      "title": "South Korea's LG Energy Expands US Battery Plant",
+      "source": "Korea Herald",
+      "date": "2026-03-17",
+      "market": "south-korea",
+      "signal": "green",
+      "url": "https://example.com",
+      "summary": "LG Energy Solution announces $4B expansion of US battery manufacturing capacity to 150GWh annually, capitalizing on IRA incentives."
+    },
+    {
+      "title": "Vietnam Launches 7GW Offshore Wind Zone",
+      "source": "Asian Development Bank",
+      "date": "2026-03-17",
+      "market": "southeast-asia",
+      "signal": "green",
+      "url": "https://example.com",
+      "summary": "Vietnam approves offshore wind development zone with 7GW potential capacity, attracting interest from European and Asian developers."
+    },
+    {
+      "title": "China Accelerates Sodium-Ion Battery Production",
+      "source": "BNEF",
+      "date": "2026-03-16",
+      "market": "china",
+      "signal": "green",
+      "url": "https://example.com",
+      "summary": "Chinese manufacturers plan 30GWh of sodium-ion battery production by 2027, targeting grid storage and low-cost EVs to complement lithium batteries."
+    },
+    {
+      "title": "Australia-Singapore Power Cable Project Delayed",
+      "source": "ABC News",
+      "date": "2026-03-15",
+      "market": "australia",
+      "signal": "yellow",
+      "url": "https://example.com",
+      "summary": "Sun Cable's ambitious Australia-Asia PowerLink faces 18-month delay due to supply chain and permitting issues, pushing timeline to 2030."
+    },
+    {
+      "title": "India Raises Renewable Energy Target to 600GW by 2030",
+      "source": "Economic Times",
+      "date": "2026-03-15",
+      "market": "india",
+      "signal": "green",
+      "url": "https://example.com",
+      "summary": "Indian government increases renewable energy target from 500GW to 600GW by 2030, with focus on solar and offshore wind development."
+    }
+  ],
+  "summary": {
+    "total_results": 10,
+    "by_signal": {
+      "green": 8,
+      "yellow": 2,
+      "red": 0
+    },
+    "by_market": {
+      "australia": 2,
+      "japan": 1,
+      "south-korea": 1,
+      "india": 2,
+      "china": 2,
+      "southeast-asia": 1,
+      "global": 1
+    }
+  }
+}
